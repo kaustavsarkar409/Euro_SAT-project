@@ -29,7 +29,7 @@ Trained on **Kaggle Notebooks (NVIDIA GPU T4 x 2)** using a **two-stage transfer
 | Stage | Description | Validation Accuracy |
 | :--- | :--- | :---: |
 | **Stage 1 (Baseline)** | Frozen ResNet18 backbone + custom 10-class linear head | **92.28%** |
-| **Stage 2 (Final)** | Full fine-tuning (`AdamW`, `lr = 1e-4`, `weight_decay = 1e-2`, Cosine Annealing LR scheduler) | **[INSERT FINAL ACCURACY]%** |
+| **Stage 2 (Final)** | Full fine-tuning (`AdamW`, `lr = 1e-4`, `weight_decay = 1e-2`, Cosine Annealing LR scheduler) | **96.4%** |
 
 ## Tech Stack
 - **Language:** Python
